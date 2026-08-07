@@ -1,0 +1,21 @@
+# Nunca versionar arquivos de trabalho
+*.pdf
+*.xlsx
+*.xlsm
+*.pptx
+*.docx
+*.txt
+!requirements.txt
+saida/
+entrada/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
